@@ -21,7 +21,7 @@ Biçim: `- [ ] başlık önerisi | slug | görsel anahtarı | not`
 - [x] Bungalovda doğum günü ve yıl dönümü sürprizi | bungalovda-dogum-gunu-surprizi | stars | | yayın: 2026-11-09
 - [x] Sapanca'da kahvaltı: bungalova servis mi, köy kahvaltısı mı? | sapanca-kahvalti-rehberi | inside | Belirli işletme adı verme. | yayın: 2026-11-12
 - [x] Maşukiye'de bungalov: Kartepe eteklerinde konaklama rehberi | masukiye-bungalov | forestlake | bolge: kocaeli/kartepe. Maşukiye'nin konumunu, Sapanca'ya ve Kartepe kayak merkezine yaklaşık uzaklığını web aramasıyla doğrula. İşletme adı verme. | yayın: 2026-11-30
-- [ ] Kartepe'de bungalov: kış ve yaz için bilmeniz gerekenler | kartepe-bungalov | snow | bolge: kocaeli/kartepe. Kayak merkezi, yol ve kar koşulları için güncel kaynak kontrol et. kartepe-mi-sapanca-mi yazısına bağlantı ver.
+- [x] Kartepe'de bungalov: kış ve yaz için bilmeniz gerekenler | kartepe-bungalov | snow | bolge: kocaeli/kartepe. Kayak merkezi, yol ve kar koşulları için güncel kaynak kontrol et. kartepe-mi-sapanca-mi yazısına bağlantı ver. | yayın: 2026-12-03
 - [ ] Şile'de bungalov: deniz kenarında mı, ormanda mı? | sile-bungalov | lake | bolge: istanbul/sile. İstanbul'dan uzaklık ve mevsim bilgisini doğrula. İşletme adı verme.
 - [ ] Abant ve Bolu'da bungalov: göl, yayla ve kış | bolu-abant-bungalov | snow | bolge: bolu/merkez. Anahtar kelime: abant bungalov, bolu bungalov. Abant Gölü, Gölcük, Yedigöller için güncel ulaşım ve mevsim bilgisini doğrula. İşletme adı verme.
 - [ ] Ağva'da bungalov: nehir kenarında hafta sonu | agva-bungalov | forestlake | bolge: istanbul/sile. Anahtar kelime: ağva bungalov. Ağva'nın Şile'ye bağlı olduğunu, Göksu ve Yeşilçay derelerini, İstanbul'dan uzaklığı doğrula. sile-bungalov yazısına bağlantı ver.
